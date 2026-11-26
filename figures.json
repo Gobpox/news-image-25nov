@@ -1,0 +1,362 @@
+{
+ "figures": [
+  {
+   "display": "14",
+   "key": "tariff_partners",
+   "keywords": [
+    "tariff",
+    "partners"
+   ],
+   "role": "TRADING PARTNERS PROPOSED",
+   "superseded": [],
+   "unit": "partners",
+   "value": 14
+  },
+  {
+   "display": "20%",
+   "key": "tariff_china_capped",
+   "keywords": [
+    "china",
+    "tariff"
+   ],
+   "role": "CHINA CAPPED RATE (DEAL HOLDS)",
+   "superseded": [],
+   "unit": "%",
+   "value": 20
+  },
+  {
+   "display": "40%",
+   "key": "tariff_china_fallback",
+   "keywords": [
+    "china",
+    "tariff"
+   ],
+   "role": "CHINA FALLBACK RATE (TRUCE FAILS)",
+   "superseded": [],
+   "unit": "%",
+   "value": 40
+  },
+  {
+   "display": "31",
+   "key": "cairo_killed",
+   "keywords": [
+    "cairo",
+    "killed"
+   ],
+   "role": "KILLED IN CAIRO TANKER FIRE",
+   "superseded": [
+    30
+   ],
+   "unit": "people",
+   "value": 31
+  },
+  {
+   "display": "21",
+   "key": "cairo_injured",
+   "keywords": [
+    "cairo",
+    "injured"
+   ],
+   "role": "INJURED IN CAIRO TANKER FIRE",
+   "superseded": [],
+   "unit": "people",
+   "value": 21
+  },
+  {
+   "display": "Shenzhou-24",
+   "key": "shenzhou_name",
+   "keywords": [
+    "shenzhou"
+   ],
+   "role": "MISSION NAME",
+   "superseded": [],
+   "unit": "",
+   "value": 24
+  },
+  {
+   "display": "76",
+   "key": "hostages_freed",
+   "keywords": [
+    "hostage",
+    "cartagena"
+   ],
+   "role": "HOSTAGES FREED IN CARTAGENA",
+   "superseded": [],
+   "unit": "people",
+   "value": 76
+  },
+  {
+   "display": "17",
+   "key": "siege_hours",
+   "keywords": [
+    "siege",
+    "hours"
+   ],
+   "role": "SIEGE LENGTH",
+   "superseded": [],
+   "unit": "hours",
+   "value": 17
+  },
+  {
+   "display": "2",
+   "key": "missiles_intercepted",
+   "keywords": [
+    "missile"
+   ],
+   "role": "BALLISTIC MISSILES INTERCEPTED (COALITION CLAIM)",
+   "superseded": [],
+   "unit": "missiles",
+   "value": 2
+  },
+  {
+   "display": "2 ships",
+   "key": "hormuz_ships",
+   "keywords": [
+    "hormuz",
+    "ships"
+   ],
+   "role": "SHIPS IRAN SAYS HIT MINES",
+   "superseded": [],
+   "unit": "ships",
+   "value": 2
+  },
+  {
+   "display": "3",
+   "key": "kyiv_buildings",
+   "keywords": [
+    "kyiv",
+    "buildings"
+   ],
+   "role": "BUILDINGS HIT IN KYIV",
+   "superseded": [],
+   "unit": "buildings",
+   "value": 3
+  },
+  {
+   "display": "11,000",
+   "key": "poundland_jobs",
+   "keywords": [
+    "poundland",
+    "jobs"
+   ],
+   "role": "JOBS AT RISK AT POUNDLAND",
+   "superseded": [],
+   "unit": "jobs",
+   "value": 11000
+  },
+  {
+   "display": "4.3%",
+   "key": "gdp_revised",
+   "keywords": [
+    "gdp"
+   ],
+   "role": "Q3 GDP, SECOND ESTIMATE (REVISED)",
+   "superseded": [],
+   "unit": "%",
+   "value": 4.3
+  },
+  {
+   "display": "3.4%",
+   "key": "gdp_first",
+   "keywords": [
+    "gdp"
+   ],
+   "role": "Q3 GDP, FIRST ESTIMATE",
+   "superseded": [],
+   "unit": "%",
+   "value": 3.4
+  },
+  {
+   "display": "2.8%",
+   "key": "nikkei_fall",
+   "keywords": [
+    "nikkei"
+   ],
+   "role": "NIKKEI FALL (WED)",
+   "superseded": [],
+   "unit": "%",
+   "value": 2.8
+  },
+  {
+   "display": "15%",
+   "key": "softbank_fall",
+   "keywords": [
+    "softbank"
+   ],
+   "role": "SOFTBANK FALL (WED)",
+   "superseded": [],
+   "unit": "%",
+   "value": 15
+  },
+  {
+   "display": "$54.9bn",
+   "key": "dell_revenue",
+   "keywords": [
+    "dell",
+    "revenue"
+   ],
+   "role": "DELL Q3 REVENUE",
+   "superseded": [],
+   "unit": "bn",
+   "value": 54.9
+  },
+  {
+   "display": "6",
+   "key": "bogor_dead",
+   "keywords": [
+    "bogor",
+    "dead"
+   ],
+   "role": "DEAD IN BOGOR MINE (WED AFTERNOON)",
+   "superseded": [],
+   "unit": "people",
+   "value": 6
+  },
+  {
+   "display": "20",
+   "key": "bogor_trapped",
+   "keywords": [
+    "bogor",
+    "trapped"
+   ],
+   "role": "MINERS STILL TRAPPED IN BOGOR",
+   "superseded": [],
+   "unit": "people",
+   "value": 20
+  },
+  {
+   "display": "36%",
+   "key": "bangladesh_rise",
+   "keywords": [
+    "bangladesh",
+    "wage"
+   ],
+   "role": "GARMENT WAGE RISE",
+   "superseded": [],
+   "unit": "%",
+   "value": 36
+  },
+  {
+   "display": "Tk 17,000",
+   "key": "bangladesh_wage",
+   "keywords": [
+    "bangladesh",
+    "wage"
+   ],
+   "role": "NEW GARMENT MINIMUM WAGE",
+   "superseded": [
+    12500
+   ],
+   "unit": "taka",
+   "value": 17000
+  },
+  {
+   "display": "3.8%",
+   "key": "inflation_pce",
+   "keywords": [
+    "inflation",
+    "pce"
+   ],
+   "role": "US PCE INFLATION, OCTOBER",
+   "superseded": [],
+   "unit": "%",
+   "value": 3.8
+  },
+  {
+   "display": "5 tons",
+   "key": "lead_azide_tons",
+   "keywords": [
+    "azide",
+    "tons"
+   ],
+   "role": "LEAD AZIDE DETONATED IN IOWA",
+   "superseded": [],
+   "unit": "tons",
+   "value": 5
+  },
+  {
+   "display": "26%",
+   "key": "uk_cap_rise",
+   "keywords": [
+    "energy",
+    "cap"
+   ],
+   "role": "UK ENERGY CAP RISE (JANUARY)",
+   "superseded": [],
+   "unit": "%",
+   "value": 26
+  },
+  {
+   "display": "£1,723",
+   "key": "uk_bill_from",
+   "keywords": [
+    "bill",
+    "energy"
+   ],
+   "role": "TYPICAL BILL BEFORE RISE",
+   "superseded": [],
+   "unit": "gbp",
+   "value": 1723
+  },
+  {
+   "display": "£2,166",
+   "key": "uk_bill_to",
+   "keywords": [
+    "bill",
+    "energy"
+   ],
+   "role": "TYPICAL BILL AFTER RISE",
+   "superseded": [],
+   "unit": "gbp",
+   "value": 2166
+  },
+  {
+   "display": "7",
+   "key": "hanoi_dead",
+   "keywords": [
+    "hanoi",
+    "killed"
+   ],
+   "role": "KILLED IN HANOI GAS BLAST",
+   "superseded": [],
+   "unit": "people",
+   "value": 7
+  },
+  {
+   "display": "9",
+   "key": "hanoi_injured",
+   "keywords": [
+    "hanoi",
+    "injured"
+   ],
+   "role": "INJURED IN HANOI GAS BLAST",
+   "superseded": [],
+   "unit": "people",
+   "value": 9
+  },
+  {
+   "display": "13",
+   "key": "rak_dead",
+   "keywords": [
+    "ras al khaimah",
+    "killed"
+   ],
+   "role": "KILLED IN RAS AL KHAIMAH BUS CRASH",
+   "superseded": [],
+   "unit": "people",
+   "value": 13
+  },
+  {
+   "display": "14",
+   "key": "rak_injured",
+   "keywords": [
+    "ras al khaimah",
+    "injured"
+   ],
+   "role": "INJURED IN RAS AL KHAIMAH BUS CRASH",
+   "superseded": [],
+   "unit": "people",
+   "value": 14
+  }
+ ]
+}
