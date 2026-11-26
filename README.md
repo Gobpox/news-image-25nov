@@ -5,10 +5,14 @@
 # The World in One Picture — Wednesday 25 November 2026
 
 A make.fun `news-image-20261125` entry: one 1024×1024 image summing up
-Wednesday 25 November 2026's world news — 3 heroes, 10 cards and a
-21-line ALSO rail: exactly 34 stories, every story dated to the day,
-with a date check naming what was excluded and a "not yet" line.
-The strap count is computed from the story table, never hand-typed.
+Wednesday 25 November 2026's world news in the ATLAS layout — a
+horizontal four-cell numbers strip under the masthead, three
+full-width heroes, a full-width dot-map ribbon whose 13 numbered pins
+index the stories below it, ten cards with square 54px medallion
+pictograms, and a protected two-column bottom zone (ALSO rail left,
+date check + how-sure legend + sources right). Exactly 34 stories,
+every story dated to the day. The strap count is computed from the
+story table, never hand-typed.
 
 ## The day
 
@@ -24,15 +28,19 @@ Tanura refinery (carried as a claim); US growth is revised up to 4.3%.
 
 Edition 24 finished 1W–1D–1L, not a finalist. The jury criticised a
 numbers rail that mixed unrelated counts, and small type in the lower
-half. This edition answers both: the rail is four separate themed
-entries, each with its own label and hairline separator (TRADE,
-DISASTER, RESCUE, ECONOMY — never one mixed statistics column), and
-the lower half is protected by one-line decks everywhere, ALSO
-sub-lines carrying only a core figure and a source, and one shared
-deck size for heroes and cards. The pictured layer is unchanged
-(date, hero and card headlines, strips, rail numbers) and confirmed-
-only: the day's seven single-outlet stories sit in ALSO with a
-REPORTED chip.
+half. This edition answers both, in a new structure: the numbers are
+a horizontal strip of four separate cells in the masthead zone, each
+with its own role label and one line of context (ECONOMY, TRADE,
+DISASTER, RESCUE — never one mixed statistics column), and the lower
+half is protected by one-line decks everywhere, ALSO sub-lines
+carrying only a core figure and a source, and one shared deck size
+for heroes and cards. The pictured layer is confirmed-only: the day's
+seven single-outlet stories sit in ALSO with a REPORTED chip. The map
+ribbon is the page's index — pin numbers match the numbered discs on
+the heroes and cards, and the segmented tally bar under the map is
+computed from the story table. Map dots are generated from rough
+continent ellipses in the same lon/lat projection as the pins, so
+every pin sits on land.
 
 ## Date traps
 
@@ -55,10 +63,11 @@ library only, deterministic bytes.
 
 - `check_numbers.py` passes with no FAIL (exit 0).
 - Seven ink-measured audits (text-vs-text, text-vs-line,
-  text-vs-graphics, strip, masthead, rail, date-check) all report
-  0 findings at a 3px minimum clearance.
+  text-vs-graphics, medallion frame clearance, masthead including
+  the numbers-strip cells, date-check box) all report 0 findings at
+  a 3px minimum clearance.
 - `gate_300.py` + checklist read by eye: date, heroes, card
-  headlines and rail numbers stand on their own at 300px.
+  headlines, strip numbers and map pins stand on their own at 300px.
 - Two runs of `draw.py` produce byte-identical PNGs.
 
 SPDX-License-Identifier: MIT
